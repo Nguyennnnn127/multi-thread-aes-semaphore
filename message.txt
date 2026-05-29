@@ -1,0 +1,1 @@
+Xin chao Server, toi dang thu nghiem AES-128-CBC va da luong.
